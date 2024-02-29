@@ -18,30 +18,10 @@
 
  샘플 코드에서 "|" 를 구분자로 사용하였으므로 이를 지정한다.
 
- 그리고 **데이터 변환**을 클릭한다.
+ 그리고 **로드**를 클릭한다.
  
 ![image](https://github.com/Jooyoung08/bibtex-csv/assets/19874601/7b00821e-4e29-49d8-a3e6-ae56fc846593)
 
-### ISSN 편집
+### 데이터 확인
 
- 현재 ISSN을 숫자형식으로 읽으면 00XXXXXX 정보 중 00 이 제거되므로 이를 수정하여야 한다.
-
- ISSN 열에서 **우클릭** > **형식 변경** > **텍스트**
- 
-![image](https://github.com/Jooyoung08/bibtex-csv/assets/19874601/0cb5456b-0ebb-4925-b5e8-545fe0b42370)
-
-
-데이터 로드 후 ISSN은 현재 XXXXXXXX으로 표기된다.
-
-XXXX-XXXX 으로 표기를 바꾸기 위해서 
-
-ISSN 열에서 첫 번째 셀 (제목, ISSN)을 제외하고 전체선택 한다.
-
-**우클릭** > **셀서식** > **표시 형식** > **사용자 지정**
-
-아무 형식이나 선택 후 다음과 같이 편집한다.
-
-**0000-0000**
-
-![image](https://github.com/Jooyoung08/bibtex-csv/assets/19874601/37f5070f-a324-42f6-9b50-8b313ea52c59)
-
+![image](https://github.com/Jooyoung08/bibtex-csv/assets/19874601/d6ab4b6a-2a98-44f7-8ba9-36577f42d01f)
