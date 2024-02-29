@@ -20,7 +20,7 @@
 
  그리고 **로드**를 클릭한다.
  
-![image](https://github.com/Jooyoung08/bibtex-csv/assets/19874601/7b00821e-4e29-49d8-a3e6-ae56fc846593)
+![image](https://github.com/Jooyoung08/bibtex-csv/assets/19874601/835a81ee-e564-4272-815f-af04767f29d0)
 
 ### 데이터 확인
 
