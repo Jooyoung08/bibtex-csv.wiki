@@ -22,6 +22,6 @@
  
 ![image](https://github.com/Jooyoung08/bibtex-csv/assets/19874601/835a81ee-e564-4272-815f-af04767f29d0)
 
-### 데이터 확인
+## 데이터 확인
 
 ![image](https://github.com/Jooyoung08/bibtex-csv/assets/19874601/d6ab4b6a-2a98-44f7-8ba9-36577f42d01f)
